@@ -1,0 +1,131 @@
+
+@import "tailwindcss";
+
+/* ========================================
+   TAIWAN MARKET LAB — DESIGN SYSTEM
+   Version 1.0
+======================================== */
+
+:root {
+  /* 01. COLORS */
+  --background: #000000;
+  --surface: #141c26;
+  --surface-hover: #1b2633;
+  --surface-elevated: #202c39;
+
+  --foreground: #e6edf3;
+  --foreground-secondary: #9baaba;
+  --foreground-muted: #657587;
+
+  --primary: #55b89a;
+  --primary-hover: #70c9aa;
+
+  --positive: #35b98a;
+  --negative: #e16e72;
+  --warning: #e4b45d;
+
+  --border: #293644;
+  --border-subtle: #202c38;
+
+  /* 02. TYPOGRAPHY */
+  --font-body: Arial, Helvetica, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --line-height: 1.5;
+  --letter-spacing: 0;
+
+  /* 03. STROKES */
+  --stroke-thin: 1px;
+  --stroke-normal: 1px;
+  --stroke-bold: 2px;
+  --stroke-color: var(--border);
+
+  /* 04. BORDERS & RADIUS */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  /* 05. SPACING */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* 06. CHARTS */
+  --chart-line-width: 2px;
+  --chart-grid-width: 1px;
+  --chart-grid-color: #293644;
+  --chart-axis-color: #657587;
+  --chart-price-color: #55b89a;
+  --chart-volume-color: #688eb8;
+}
+
+/* ========================================
+   TAILWIND THEME CONNECTION
+======================================== */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-primary: var(--primary);
+  --color-positive: var(--positive);
+  --color-negative: var(--negative);
+  --color-border: var(--border);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* ========================================
+   GLOBAL BASE STYLES
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--weight-normal);
+  line-height: var(--line-height);
+  letter-spacing: var(--letter-spacing);
+  margin: 0;
+}
+
+/* Selection */
+::selection {
+  background: var(--primary);
+  color: #0c1118;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--surface-elevated);
+  border-radius: var(--radius-md);
+}
